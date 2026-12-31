@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_videochatgpt2",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above 0.35",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.29,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.063,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 13:36",
+ "notes": "Video-ChatGPT 7B (Maaz et al. 2024), still image as a video of 100 equal frames; weights mmaaz60/LLaVA-7B-Lightening-v1-1; shape 0.390, relation 0.190; parsable replies 199/200; peak VRAM 13.4 GiB; seed 777"
+}
